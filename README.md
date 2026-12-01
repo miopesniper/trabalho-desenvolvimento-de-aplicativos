@@ -51,6 +51,9 @@ npm run dev
 No `.env` vão a URL do projeto, a anon key e a service role key do Supabase (Project Settings > API).
 A API roda na porta 3333.
 
+A API também está publicada no Render: https://eventflow-api-6g3z.onrender.com
+(no plano gratuito ela desliga depois de um tempo parada, então a primeira requisição pode demorar uns 30 segundos)
+
 ### Rotas
 
 Todas as rotas, menos login e refresh, precisam do header `Authorization: Bearer <token>`.
@@ -82,7 +85,8 @@ cp .env.example .env
 npx expo run:android
 ```
 
-No `.env` vai o endereço da API. No emulador é `http://10.0.2.2:3333`.
+No `.env` vai o endereço da API: `https://eventflow-api-6g3z.onrender.com` para usar a API publicada,
+ou `http://10.0.2.2:3333` para usar a API rodando no próprio computador pelo emulador.
 
 ## APK
 
